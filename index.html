@@ -118,7 +118,7 @@ a{color:var(--gold)}
       <li>무대 · 연출 · 영상(3분 이내) 제공</li>
       <li>웰컴 갈라 파티로 이어지는 개막의 밤</li>
     </ul>
-    <a class="btn w" href="#apply" data-tab="s" data-tier="패션쇼 무대 (30분)">패션쇼 무대 신청</a>
+    <a class="btn w" href="#apply" data-tab="s" data-tier="국제휴먼올림픽 패션쇼 무대 (30분)">패션쇼 무대 신청</a>
   </div>
 </div></section>
 
@@ -166,14 +166,42 @@ textarea{min-height:110px;resize:vertical}
 .done{grid-column:1/-1;background:#EEF1F9;border-radius:12px;padding:18px 20px;display:none}
 .done pre{white-space:pre-wrap;font:15px/1.6 'Noto Sans KR',sans-serif;margin:10px 0;background:#fff;border-radius:8px;padding:12px}
 .done .row{display:flex;flex-wrap:wrap;gap:10px}
+.pk ul.pr{list-style:none;padding:0;margin:8px 0 12px}
+.pk ul.pr li{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed #C9CFDC;padding:4px 0}
+.pk ul.pr span{font-weight:700;font-size:17px}.pk ul.pr b{font-size:28px;color:var(--bg)}
+.pk .tb{display:block;width:100%;text-align:left;font:inherit;background:var(--gold);color:var(--bg);border:0;border-radius:16px;padding:24px 26px;cursor:pointer}
+.pk .tb .n{display:block;font-weight:900;color:var(--bg);font-size:16px}.pk .tb .p{display:block}
+.pk .tb .d{display:block;font-size:16px;line-height:1.6}
+.pk .tb .more{display:inline-block;margin-top:14px;background:var(--bg);color:#fff;border-radius:999px;padding:10px 18px;font-weight:900;font-size:15px}
+.pk .tb:hover .more{background:var(--red)}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:-24px 0 40px}
+.tiers[hidden]{display:none}
+.tc{background:#fff;color:var(--bg);border-radius:14px;padding:20px 22px;position:relative;border-top:6px solid var(--gold)}
+.tc.rec{border-top-color:var(--red)}.tc.top{background:var(--bg);color:#fff;border:2px solid var(--gold);border-top-width:6px}
+.tc em{position:absolute;top:14px;right:14px;background:var(--red);color:#fff;font-style:normal;font-weight:900;font-size:13px;border-radius:999px;padding:3px 10px}
+.tc h3{margin:0;font-size:20px;font-weight:900}.tc .tp{font-size:30px;margin:4px 0;color:var(--red)}.tc.top .tp{color:var(--gold)}
+.tc .q{margin:0 0 8px;font-size:14px;opacity:.75}
+.tc ul{margin:0;padding-left:18px;font-size:15px;line-height:1.65}
+.tn{grid-column:1/-1;font-size:14px;opacity:.8;margin:4px 0 0}
 </style>
 <section class="band" id="apply"><div class="wrap">
   <div class="kick">참가 · 후원 안내</div>
   <h2>참가자와 후원 기업을 모집합니다</h2>
   <div class="pk">
-    <div><div class="n">참가자 패키지</div><div class="en p">US$300</div>참가비 · 2일 디너 · 인증패 · 트로피 · 상장<small>태국 외 해외 참가자 기준 · 항공과 현지 편의(호텔 · 식사 · 관광 · 교통 · 통역)는 별도</small></div>
-    <div><div class="n">패션쇼 무대</div><div class="en p">700만 원</div>30분 무대 · 무대 · 연출 · 영상(3분 이내)<small>협회 · 회사 단위 · 항공과 현지 편의 별도</small></div>
-    <div class="hi"><div class="n">부스 · 협찬 기업</div><div class="en p">500만 원~</div>브론즈부터 타이틀까지 6등급 · 현장 판매 · 라이브커머스<small style="color:#0F1B4A">인 · 허가(ADD) 비용은 별도 상담</small></div>
+    <div><div class="n">국제휴먼올림픽 참가자 패키지</div>
+      <ul class="pr"><li><span>학생</span><b class="en">US$200</b></li><li><span>일반</span><b class="en">US$300</b></li><li><span>마스터즈</span><b class="en">US$400</b></li></ul>
+      참가비 · 2일 디너 · 인증패 · 트로피 · 상장<small>태국 외 해외 참가자 기준 · 항공과 현지 편의(호텔 · 식사 · 관광 · 교통 · 통역)는 별도</small></div>
+    <div><div class="n">국제휴먼올림픽 패션쇼 무대</div><div class="en p">700만 원</div>30분 무대 · 무대 · 연출<br><b>영상 제공 (3분 이내)</b><small>협회 · 회사 단위 · 항공과 현지 편의 별도</small></div>
+    <button type="button" class="hi tb" id="tierBtn" aria-expanded="false" aria-controls="tiers"><span class="n">부스 · 협찬 기업</span><span class="en p">500만 원~</span><span class="d">브론즈부터 타이틀까지 6등급 · 현장 판매 · 라이브커머스<br><b>태국 인 · 허가 (ADD) 진출 상담</b></span><span class="more" id="tierMore">6등급 혜택 자세히 보기 ▼</span></button>
+  </div>
+  <div class="tiers" id="tiers" hidden>
+    <div class="tc rec"><em>추천</em><h3>브론즈</h3><div class="en tp">500만 원</div><p class="q">20개사 모집</p><ul><li>Cloud 11 메인 공간 2m × 3m</li><li>통역 또는 판매원 지원</li><li>라이브커머스 공동 소개</li><li>태국 인 · 허가(ADD) 진출 상담</li></ul></div>
+    <div class="tc"><h3>실버</h3><div class="en tp">1,500만 원</div><p class="q">30개사 모집</p><ul><li>부스 3m × 3m + 상담 테이블</li><li>로고 전체 노출 · 통역 또는 판매원</li><li>참가 패키지 1인 (3박 5일)</li><li>인플루언서 태국 1명 · 숏폼 2회</li><li>Hall 스크린 15초 1회 · 라이브커머스 1회</li><li>태국 인 · 허가(ADD) 진출 상담</li></ul></div>
+    <div class="tc"><h3>골드</h3><div class="en tp">2,500만 원</div><p class="q">15개사 모집</p><ul><li>분야별 존(Zone) 공식 파트너</li><li>부스 3m × 4m + 상담 테이블</li><li>참가 패키지 2인 (3박 5일)</li><li>인플루언서 · 숏폼 3회</li><li>Hall 스크린 15초 하루 1회 · 라이브커머스 3회</li><li>진출 소개 영상 · 인 · 허가(ADD) 상담</li></ul></div>
+    <div class="tc"><h3>플래티넘</h3><div class="en tp">5,000만 원</div><p class="q">4개사 모집 · 협의 가능</p><ul><li>인기 프로그램 1개 회사 이름 네이밍</li><li>무대 시상 · 프로그램 영상</li><li>스크린 주요 위치 30초 하루 5회</li><li>부스 4m × 4m · 참가 패키지 4인</li><li>인플루언서 태국 2 · 한국 1</li><li>태국 인 · 허가(ADD) 진출 지원</li></ul></div>
+    <div class="tc"><h3>다이아몬드</h3><div class="en tp">1억 원</div><p class="q">2개사 모집 · 협의 가능</p><ul><li>Hall 대형 프로그램 네이밍</li><li>무대 인사 · 시상 · 하이라이트 영상</li><li>스크린 상단 30초 하루 3회</li><li>부스 4m × 5m · 참가 패키지 6인</li><li>인플루언서 태국 4 · 한국 2</li><li>동종 업종 독점 · 인 · 허가(ADD) 지원</li></ul></div>
+    <div class="tc top"><h3>타이틀</h3><div class="en tp">2억 원</div><p class="q">1개사 한정 · 협의 가능</p><ul><li>"K-Vibe Festa 2027 presented by 귀사"</li><li>모든 프로그램 메인 타이틀 · 스크린 최상단</li><li>개막 · 폐막 무대 + 대상 시상</li><li>메인 홍보관 5m × 5m · 참가 패키지 8인</li><li>라이브커머스 단독 60분 × 3회</li><li>동종 업종 독점 · 인 · 허가(ADD) 전담 지원</li></ul></div>
+    <p class="tn">3일 행사 총액 · 부가세 별도 · 인 · 허가 비용 별도 · 참가 패키지는 항공 · 숙소 · 식사 · 교통 포함 · 혜택은 (안)이며 협의로 조정할 수 있습니다.</p>
   </div>
   <div class="gf">
     <div><b>구글 폼으로 간편 신청</b><span>참가자 · 패션쇼 · 부스 · 후원 기업 모두 한 곳에서 신청할 수 있어요.</span></div>
@@ -190,9 +218,10 @@ textarea{min-height:110px;resize:vertical}
     <label>이메일<input id="email" type="email" autocomplete="email"></label>
     <label>국가<select id="country"></select></label>
     <label id="orgL">소속 (협회 · 학원 · 샵)<input id="org"></label>
+    <label id="clsL">참가 구분<select id="cls"><option>일반 (US$300)</option><option>학생 (US$200)</option><option>마스터즈 (US$400)</option></select></label>
     <label id="catL">참가 종목<select id="cat"></select></label>
     <label id="numL">참가 인원<input id="num" type="number" min="1" value="1" inputmode="numeric"></label>
-    <label id="tierL" hidden>관심 등급<select id="tier"><option>브론즈</option><option>실버</option><option>골드</option><option>플래티넘</option><option>다이아몬드</option><option>타이틀</option><option>패션쇼 무대 (30분)</option><option>상담 후 결정</option></select></label>
+    <label id="tierL" hidden>관심 등급<select id="tier"><option>브론즈</option><option>실버</option><option>골드</option><option>플래티넘</option><option>다이아몬드</option><option>타이틀</option><option>국제휴먼올림픽 패션쇼 무대 (30분)</option><option>상담 후 결정</option></select></label>
     <label class="full">문의 내용<textarea id="msg" placeholder="궁금한 점이나 요청 사항을 적어주세요"></textarea></label>
     <div style="grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
       <button class="btn g" type="submit" id="sb">신청서 작성 완료</button>
@@ -248,7 +277,7 @@ $('country').innerHTML=NAT.map(([e,k])=>`<option>${k} (${e})</option>`).join('')
 $('cat').innerHTML=CATS.map(c=>`<option>${c}</option>`).join('')+'<option>미인대회</option><option>여러 종목</option>';
 let mode='p';
 const setMode=m=>{mode=m;$('tp').setAttribute('aria-selected',m==='p');$('ts').setAttribute('aria-selected',m==='s');
-  $('catL').hidden=m!=='p';$('numL').hidden=m!=='p';$('tierL').hidden=m!=='s';
+  $('catL').hidden=m!=='p';$('clsL').hidden=m!=='p';$('numL').hidden=m!=='p';$('tierL').hidden=m!=='s';
   $('orgL').firstChild.textContent=m==='p'?'소속 (협회 · 학원 · 샵)':'회사 · 기관명 ';$('done').style.display='none'};
 $('tp').addEventListener('click',()=>setMode('p'));$('ts').addEventListener('click',()=>setMode('s'));
 document.querySelectorAll('[data-tab]').forEach(a=>a.addEventListener('click',()=>{setMode(a.dataset.tab);if(a.dataset.tier)$('tier').value=a.dataset.tier}));
@@ -260,7 +289,7 @@ $('f').addEventListener('submit',e=>{e.preventDefault();
   const L=[mode==='p'?'[제39회 국제휴먼올림픽 참가 신청]':'[제39회 국제휴먼올림픽 후원 · 기업 참여 신청]',
     '이름: '+v('name'),'연락처: '+v('phone'),'이메일: '+(v('email')||'-'),'국가: '+v('country'),
     (mode==='p'?'소속: ':'회사 · 기관: ')+(v('org')||'-')];
-  if(mode==='p'){L.push('참가 종목: '+v('cat'),'참가 인원: '+(v('num')||'1')+'명')}else{L.push('관심 등급: '+v('tier'))}
+  if(mode==='p'){L.push('참가 구분: '+v('cls'),'참가 종목: '+v('cat'),'참가 인원: '+(v('num')||'1')+'명')}else{L.push('관심 등급: '+v('tier'))}
   L.push('문의 내용: '+(v('msg')||'-'));
   text=L.join('\n');$('sum').textContent=text;
   $('mail').href='mailto:kyu0873@naver.com?subject='+encodeURIComponent(L[0])+'&body='+encodeURIComponent(text);
@@ -268,6 +297,10 @@ $('f').addEventListener('submit',e=>{e.preventDefault();
 });
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(text);$('copy').textContent='복사됨'}catch(_){$('copy').textContent='길게 눌러 복사해 주세요'}});
 }
+</script>
+<script>
+(function(){var b=document.getElementById('tierBtn'),t=document.getElementById('tiers'),m=document.getElementById('tierMore');
+b.addEventListener('click',function(){var o=t.hidden;t.hidden=!o;b.setAttribute('aria-expanded',o);m.textContent=o?'6등급 혜택 접기 ▲':'6등급 혜택 자세히 보기 ▼';if(o)t.scrollIntoView({behavior:'smooth',block:'nearest'});});})();
 </script>
 </body>
 </html>
